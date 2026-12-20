@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Test and notebook artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# Local files
+.env
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# Keep the app's trained model; ignore other serialized model files.
+*.pkl
+!student_gpa_model.pkl
+*.joblib
